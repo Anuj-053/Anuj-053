@@ -7,7 +7,6 @@
 - 💻 Solved **1000+ DSA problems**
 - 🏆 Active across multiple competitive platforms  
 - 🌐 Building dynamic, full-stack web applications
-- ♟️ Casual chess player
 ---
 
 ## 📊 Github Stats
@@ -31,14 +30,6 @@
 
 <a href="https://www.codechef.com/users/anuj053">
 <img src="https://img.shields.io/badge/CodeChef-anuj053-5B4638?logo=codechef&logoColor=white&style=for-the-badge" alt="CodeChef Profile" />
-</a>
-
----
-
-## ♟️ Chess Profile
-
-<a href="https://www.chess.com/member/A9uj_kumar">
-<img src="https://img.shields.io/badge/Chess.com-A9uj__kumar-2C2C2C?logo=chess.com&logoColor=white&style=for-the-badge" alt="Chess Profile" />
 </a>
 
 ---
